@@ -5,6 +5,6 @@
  * [Headers]()
  * [Links]()
  * [Images]()
- * [Blockquotes]()
+ * [Blockquotes](https://github.com/AmandaGudmand/Studieteknik/wiki/Blockquotes)
  * [Lists]()
  * [Paragraphs]()
