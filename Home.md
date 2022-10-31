@@ -7,4 +7,4 @@
  * [Images](https://github.com/AmandaGudmand/Studieteknik/wiki/Images)
  * [Blockquotes](https://github.com/AmandaGudmand/Studieteknik/wiki/Blockquotes)
  * [Lists](https://github.com/AmandaGudmand/Studieteknik/wiki/Lists)
- * [Paragraphs]()
+ * [Paragraphs](https://github.com/AmandaGudmand/Studieteknik/wiki/Paragraphs)
