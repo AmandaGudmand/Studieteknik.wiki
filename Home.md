@@ -8,4 +8,4 @@
  * [Blockquotes](https://github.com/AmandaGudmand/Studieteknik/wiki/Blockquotes)
  * [Lists](https://github.com/AmandaGudmand/Studieteknik/wiki/Lists)
  * [Paragraphs](https://github.com/AmandaGudmand/Studieteknik/wiki/Paragraphs)
-### [Mit board](https://github.com/users/AmandaGudmand/projects/1/views/1)
+### [My board](https://github.com/users/AmandaGudmand/projects/1/views/1)
