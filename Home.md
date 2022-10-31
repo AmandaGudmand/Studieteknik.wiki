@@ -3,7 +3,7 @@
 * ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
  * [Italics and Bold](https://github.com/AmandaGudmand/Studieteknik/wiki/Italics-and-Bold)
  * [Headers](https://github.com/AmandaGudmand/Studieteknik/wiki/Headers)
- * [Links]()
+ * [Links](https://github.com/AmandaGudmand/Studieteknik/wiki/Links)
  * [Images](https://github.com/AmandaGudmand/Studieteknik/wiki/Images)
  * [Blockquotes](https://github.com/AmandaGudmand/Studieteknik/wiki/Blockquotes)
  * [Lists]()
