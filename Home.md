@@ -6,5 +6,5 @@
  * [Links](https://github.com/AmandaGudmand/Studieteknik/wiki/Links)
  * [Images](https://github.com/AmandaGudmand/Studieteknik/wiki/Images)
  * [Blockquotes](https://github.com/AmandaGudmand/Studieteknik/wiki/Blockquotes)
- * [Lists]()
+ * [Lists](https://github.com/AmandaGudmand/Studieteknik/wiki/Lists)
  * [Paragraphs]()
