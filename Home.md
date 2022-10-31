@@ -1,3 +1,10 @@
 # Studieteknik
 * ### Målpind: [Se målpind](https://github.com/AmandaGudmand/Studieteknik/wiki/M%C3%A5lpind)
 * ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
+ * [Italics and Bold]()
+ * [Headers]()
+ * [Links]()
+ * [Images]()
+ * [Blockquotes]()
+ * [Lists]()
+ * [Paragraphs]()
