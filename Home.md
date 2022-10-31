@@ -2,7 +2,7 @@
 * ### Målpind: [Se målpind](https://github.com/AmandaGudmand/Studieteknik/wiki/M%C3%A5lpind)
 * ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
  * [Italics and Bold]()
- * [Headers]()
+ * [Headers](https://github.com/AmandaGudmand/Studieteknik/wiki/Headers)
  * [Links]()
  * [Images]()
  * [Blockquotes](https://github.com/AmandaGudmand/Studieteknik/wiki/Blockquotes)
