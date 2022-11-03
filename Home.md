@@ -16,3 +16,4 @@
 ### User story for søgemaskinen for H3 forløb
 * Når programmet åbner skal man kunne vælge imellem (1)fag, (2)lærer eller (3)elev. Når brugeren trykker 1 for fag skal en linje med muligheder over de forskellige fag komme op. Hvis et af de fag skrives ind skal programmet give navnet på læreren, antallet af elever samt en liste over alle elevers navne for det fag. Derefter skal den første valgmulighed for fag, lærer eller elev stå i bunden så brugeren kan søge igen hvis det er nødvendigt.
 ### [Use case](https://github.com/AmandaGudmand/Studieteknik/wiki/Use-case)
+### [Design](https://github.com/AmandaGudmand/Studieteknik/wiki/Design)
